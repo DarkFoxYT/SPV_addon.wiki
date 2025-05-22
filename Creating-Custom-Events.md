@@ -25,3 +25,6 @@ public class MyCustomEvent extends AbstractEvent {
 ## To register your event:
 ```
 EventManager.INSTANCE.register(new Identifier("yourmod", "my_event"), MyCustomEvent::new);
+
+
+[Back to main page](https://github.com/DarkFoxYT/SPV_addon/wiki)
