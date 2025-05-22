@@ -6,22 +6,22 @@
 
 ##  📋 Table of Contents
 
-[Overview](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/_edit#overview)
+[Overview](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/overview)
 
-[Getting Started](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/_edit#getting-started)
+[Getting Started](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/getting-started)
 
-[Registering Custom HUD Elements](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/_edit#registering-custom-hud-elements)
+[Registering Custom HUD Elements](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/registering-custom-hud-elements)
 
-[Creating Custom Events](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/_edit#creating-custom-events)
+[Creating Custom Events](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/creating-custom-events)
 
-[Integrating with Component Systems](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/_edit#integrating-with-component-systems)
+[Integrating with Component Systems](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/integrating-with-component-systems)
 
-[Example: Basic Modding Addon](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/_edit#example-basic-modding-addon)
+[Example: Basic Modding Addon](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/example-basic-modding-addon)
 
-[Advanced: Custom API Utilities](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/_edit#advanced-custom-api-utilities)
+[Advanced: Custom API Utilities](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/advanced-custom-api-utilities)
 
-[API Reference](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/_edit#api-reference)
+[API Reference](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/api-reference)
 
-[Modding Tips & Best Practices](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/_edit#modding-tips--best-practices)
+[Modding Tips & Best Practices](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/modding-tips--best-practices)
 
-[Links & Resources](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/_edit#links--resources)
+[Links & Resources](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/links--resources)
