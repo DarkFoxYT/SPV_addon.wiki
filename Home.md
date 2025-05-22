@@ -1,8 +1,8 @@
 #  SPV-Addon Modding API Guide
 
-##  Welcome to the SPV-Addon Modding API Guide!
-###  This documentation is for modders who want to extend, hook into, or add new content to the [SP-Backrooms Revamped]
-###  (https://github.com/SpacePotatoee/MinecraftFoundFootage) mod or SPV Addon.
+**Welcome to the SPV-Addon Modding API Guide!**
+This documentation is for modders who want to extend, hook into, or add new content to the [SP-Backrooms Revamped]
+(https://github.com/SpacePotatoee/MinecraftFoundFootage) mod or SPV Addon.
 
 ##  📋 Table of Contents
 
@@ -25,3 +25,8 @@
 [Modding Tips & Best Practices](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/modding-tips--best-practices)
 
 [Links & Resources](https://github.com/DarkFoxYT/SPV_addon/wiki/Home/links--resources)
+
+
+## Help
+
+Need help? Open an issue or ask in [issues tab](https://github.com/DarkFoxYT/SPV_addon/issues).
