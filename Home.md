@@ -1,7 +1,7 @@
 #  SPV-Addon Modding API Guide
 
-**Welcome to the SPV-Addon Modding API Guide!**
-This documentation is for modders who want to extend, hook into, or add new content to the [SP-Backrooms Revamped]
+**Welcome to the SPV-Addon Modding Guide!**
+This documentation is for modders who want to extend, hook into, or add new content to [the Found Footage Mod]
 (https://github.com/SpacePotatoee/MinecraftFoundFootage) mod or SPV Addon.
 
 ##  📋 Table of Contents
